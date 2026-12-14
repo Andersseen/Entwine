@@ -12,7 +12,7 @@ serde_json.workspace = true
 flowview-compiler = { workspace = true, optional = true }
 pulldown-cmark = "0.13"
 serde_yaml = { package = "yaml_serde", version = "0.10" }
-walkdir = "2"
+walkdir = "3"
 percent-encoding = "2"
 toml = "1.1"
 
